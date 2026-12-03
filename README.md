@@ -35,8 +35,8 @@
 
 
 
-### Name:
-### Register Number: 
+### Name:Seshan B
+### Register Number: 26011453
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
