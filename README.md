@@ -17,16 +17,13 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+### 1. Visit the Virtual Labs website and open the Grashof Four Bar Mechanism experiment.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
+### 2. Go to the Variables section and provide the required link dimensions and input angle.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
+### 3. Click the Play button to start the simulation and study the movement of the mechanism.
 
+### 4. Examine the position, velocity, and acceleration graphs, and note down the observed values.
 
 ## Velocity diagram
 ###  Scale: 10 m/s = 100 mm (say) 
